@@ -2,5 +2,5 @@ replicaCount: 3
 
 image:
   repository: shadykala/hello-world-app
-  tag: "6"
+  tag: "9"
   pullPolicy: IfNotPresent
